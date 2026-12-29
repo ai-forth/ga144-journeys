@@ -6,7 +6,7 @@ Start with [Jezek and the Quiet Trail](adventures/01-jezek-quiet-trail/README.md
 
 ## Adventures
 
-The first six adventures are collected from [Volatco Forest Creature Adventures](https://volatco.dev/adventures/); the seventh is inspired by Cartheur's Raven journey. Each is a starting point for an experiment.
+The first six adventures are collected from [Volatco Forest Creature Adventures](https://volatco.dev/adventures/); the seventh is inspired by Cartheur's Raven journey, and the eighth explores the chip's own landscape. Each is a starting point for an experiment.
 
 - [Jezek and the Quiet Trail](adventures/01-jezek-quiet-trail/README.md) — event-driven sensing and low idle draw.
 - [Viver and the Signal Bridge](adventures/02-viver-signal-bridge/README.md) — inter-node sensor data transfer.
@@ -15,6 +15,7 @@ The first six adventures are collected from [Volatco Forest Creature Adventures]
 - [Hedgehog Night Watch](adventures/05-hedgehog-night-watch/README.md) — watchdog recovery.
 - [Badger Power Audit](adventures/06-badger-power-audit/README.md) — idle, active and burst power measurements.
 - [Veyva and the Hidden Signal](adventures/07-veyva-hidden-signal/README.md) — trace a word between nodes and follow the evidence.
+- [Neighbors on the Die](adventures/08-neighbors-on-the-die/README.md) — explore a word passing between adjacent nodes inside one chip.
 
 ## Guides
 
