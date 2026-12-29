@@ -4,6 +4,18 @@ Forest creature adventures for exploring what can be done with Volatco, using SO
 
 Start with [Jezek and the Quiet Trail](adventures/01-jezek-quiet-trail/README.md). It specifies an Alpha-style reflex and a first path from a functional simulation to a board experiment. The scenario and workflows are starting specifications; no implementation or test results are claimed yet.
 
+## Adventures
+
+The first six adventures are collected from [Volatco Forest Creature Adventures](https://volatco.dev/adventures/); the seventh is inspired by Cartheur's Raven journey. Each is a starting point for an experiment.
+
+- [Jezek and the Quiet Trail](adventures/01-jezek-quiet-trail/README.md) — event-driven sensing and low idle draw.
+- [Viver and the Signal Bridge](adventures/02-viver-signal-bridge/README.md) — inter-node sensor data transfer.
+- [Owl at J8](adventures/03-owl-at-j8/README.md) — serial debugging and reset.
+- [Fox in the Rain](adventures/04-fox-in-the-rain/README.md) — noisy and intermittent inputs.
+- [Hedgehog Night Watch](adventures/05-hedgehog-night-watch/README.md) — watchdog recovery.
+- [Badger Power Audit](adventures/06-badger-power-audit/README.md) — idle, active and burst power measurements.
+- [Veyva and the Hidden Signal](adventures/07-veyva-hidden-signal/README.md) — trace a word between nodes and follow the evidence.
+
 ## Guides
 
 - [Getting started with SOFTSIM](docs/setup-softsim.md)
