@@ -1,5 +1,9 @@
 # Jezek and the Quiet Trail
 
+<img src="assets/jezek-quiet-trail.jpg" alt="Jezek and woodland friends explore event-driven sensing on the Quiet Trail" width="500">
+
+Artwork from the [Volatco Forest Creature Adventures](https://volatco.github.io/).
+
 Jezek travels along a quiet trail. When the path is clear, Jezek continues; when an obstacle appears, Jezek turns. This first adventure uses a simple Alpha-style reflex to explore event-driven input and response on a GA144.
 
 **Status:** scenario specified; implementation, SOFTSIM run and hardware run not yet completed.
